@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Trinetra",
+    "slug": "trinetra-vision",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#060913"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Trinetra uses your camera to scan objects live.",
+        "NSPhotoLibraryUsageDescription": "Trinetra accesses your photo library to classify uploaded images."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    }
+  }
+}
